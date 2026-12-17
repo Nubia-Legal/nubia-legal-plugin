@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nubia-legal": {
+      "type": "http",
+      "url": "https://nubia.legal/mcp"
+    }
+  }
+}
