@@ -7,7 +7,7 @@ Son dos envíos en https://claude.ai/directory/manage: primero el conector (el s
 1. Instala GitHub CLI si no lo tienes (`winget install GitHub.cli`) y entra: `gh auth login`.
 2. Desde esta carpeta (C:\Users\Henrry Isaac Durán\nubia-legal-plugin) crea el repo privado y súbelo:
    `gh repo create nubia-legal-plugin --private --source . --remote origin --push`
-3. Escribe tu usuario de GitHub en `.claude-plugin/plugin.json` (campo `repository`, hoy dice TU_USUARIO_GITHUB), y haz commit y push:
+3. Escribe tu usuario de GitHub en `.claude-plugin/plugin.json` (campo `repository`, hoy dice Nubia-Legal), y haz commit y push:
    `git add -A && git commit -m "Ajustar URL del repositorio" && git push`
 4. En claude.ai, conecta tu cuenta de GitHub (el portal te lo pide) e instala la app "Claude GitHub App" en ese repositorio (el portal te da el enlace). Acepta el aviso de que el código privado se sube a Anthropic para escaneo.
 5. Cuando el plugin esté aprobado, pasa el repo a público (obligatorio para publicar):

@@ -5,7 +5,7 @@
   "description": "Consulta legislación, jurisprudencia e instituciones públicas de Panamá desde Claude, con cita de norma, artículo y enlace a la fuente. Servidor de solo lectura, sin cuenta ni inicio de sesión.",
   "author": { "name": "Nubia Legal", "url": "https://nubia.legal" },
   "homepage": "https://nubia.legal",
-  "repository": "https://github.com/TU_USUARIO_GITHUB/nubia-legal-plugin",
+  "repository": "https://github.com/Nubia-Legal/nubia-legal-plugin",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://nubia.legal/privacidad",
