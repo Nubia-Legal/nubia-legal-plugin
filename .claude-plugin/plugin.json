@@ -1,13 +1,1 @@
-{
-  "name": "nubia-legal",
-  "displayName": "Nubia Legal: Derecho Panameño",
-  "version": "1.0.0",
-  "description": "Consulta legislación, jurisprudencia e instituciones públicas de Panamá desde Claude, con cita de norma, artículo y enlace a la fuente. Servidor de solo lectura, sin cuenta ni inicio de sesión.",
-  "author": { "name": "Nubia Legal", "url": "https://nubia.legal" },
-  "homepage": "https://nubia.legal",
-  "repository": "https://github.com/Nubia-Legal/nubia-legal-plugin",
-  "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://nubia.legal/privacidad",
-  "keywords": ["panama", "derecho", "legislacion", "jurisprudencia", "mcp"]
-}
+{"name": "nubia-legal", "displayName": "Nubia Legal: Derecho Panameño", "version": "1.0.0", "description": "Consulta legislación, jurisprudencia e instituciones públicas de Panamá desde Claude, con cita de norma, artículo y enlace a la fuente. Servidor de solo lectura, sin cuenta ni inicio de sesión.", "author": {"name": "Nubia Legal", "url": "https://nubia.legal"}, "homepage": "https://nubia.legal", "repository": "https://github.com/Nubia-Legal/nubia-legal-plugin", "license": "MIT", "icon": "./.claude-plugin/icon.png", "privacyPolicyUrl": "https://nubia.legal/privacidad", "supportUrl": "https://nubia.legal/soporte", "documentationUrl": "https://nubia.legal/plugin", "termsOfServiceUrl": "https://nubia.legal/plugin/terminos", "keywords": ["panama", "derecho", "legislacion", "jurisprudencia", "mcp"]}
