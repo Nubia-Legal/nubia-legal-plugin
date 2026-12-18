@@ -1,6 +1,6 @@
 # Nubia Legal: Derecho Panameño
 
-Plugin de Claude que conecta con el servidor MCP público de Nubia Legal (`https://nubia.legal/mcp`) para consultar legislación, jurisprudencia e instituciones públicas de Panamá.
+Plugin de Claude que conecta con el servidor MCP público de Nubia Legal (`nubia.legal/mcp`) para consultar legislación, jurisprudencia e instituciones públicas de Panamá.
 
 ## Qué hace
 
@@ -27,10 +27,10 @@ Instale el plugin y haga preguntas en lenguaje natural, por ejemplo: "¿Qué dic
 ## Datos y privacidad
 
 - El servidor es público, de solo lectura y no requiere cuenta ni inicio de sesión.
-- Las consultas que usted escribe (por ejemplo, el texto de búsqueda o el número de un artículo) se envían a `https://nubia.legal/mcp`. El plugin no envía datos a ningún otro servicio ni guarda nada por su cuenta.
+- Las consultas que usted escribe (por ejemplo, el texto de búsqueda o el número de un artículo) se envían a `nubia.legal/mcp`. El plugin no envía datos a ningún otro servicio ni guarda nada por su cuenta.
 - El servidor conserva un registro técnico de uso por 90 días.
 - No escriba datos personales ni información confidencial en las búsquedas.
-- Política de privacidad: https://nubia.legal/privacidad (sección "Plugin y conector MCP").
+- Política de privacidad: nubia.legal/privacidad (sección "Plugin y conector MCP").
 
 ## Límites
 
@@ -39,7 +39,7 @@ Instale el plugin y haga preguntas en lenguaje natural, por ejemplo: "¿Qué dic
 
 ## Soporte
 
-Correo: soporte@nubia.legal. Sitio: https://nubia.legal
+Correo: soporte@nubia.legal. Sitio: nubia.legal
 
 ## Licencia
 

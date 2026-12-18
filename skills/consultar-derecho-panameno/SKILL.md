@@ -5,7 +5,7 @@ description: Consulta legislación, jurisprudencia e instituciones públicas de 
 
 # Consultar derecho panameño con Nubia Legal
 
-Este skill describe cómo usar las herramientas del conector `nubia-legal` (servidor MCP público de solo lectura en https://nubia.legal/mcp) y cómo presentar los resultados.
+Este skill describe cómo usar las herramientas del conector `nubia-legal` (servidor MCP público de solo lectura en nubia.legal/mcp) y cómo presentar los resultados.
 
 ## Qué herramienta usar según la consulta
 
@@ -36,4 +36,4 @@ Este skill describe cómo usar las herramientas del conector `nubia-legal` (serv
 - Si la herramienta no devuelve resultados, decirlo de forma clara e indicar qué se buscó.
 - Indicar que la información proviene de fuentes públicas, que puede estar incompleta o desactualizada y que debe verificarse en la fuente oficial. La respuesta es informativa y no es asesoría legal.
 
-Política de privacidad del conector: https://nubia.legal/privacidad
+Política de privacidad del conector: nubia.legal/privacidad
