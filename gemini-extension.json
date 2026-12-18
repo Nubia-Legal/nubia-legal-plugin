@@ -1,0 +1,11 @@
+{
+  "name": "nubia-legal",
+  "version": "1.0.0",
+  "description": "Consulta de leyes, fallos y sitios de instituciones públicas de Panamá, con enlace a la fuente. Solo lectura, sin cuenta.",
+  "mcpServers": {
+    "nubia-legal": {
+      "httpUrl": "https://nubia.legal/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
